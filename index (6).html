@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio showcasing web design and development projects with semantic HTML5 and accessibility standards.">
+    <meta name="keywords" content="web design, portfolio, HTML5, accessibility, WCAG">
+    <meta name="author" content="Your Name">
+    <meta name="theme-color" content="#2c3e50">
+    <meta property="og:title" content="Professional Portfolio | Web Designer">
+    <meta property="og:description" content="Explore my work in web design and development">
+    <meta property="og:type" content="website">
+    
+    <title>Home | Professional Portfolio - Web Designer</title>
+    <link rel="canonical" href="https://yourportfolio.com/">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header Navigation -->
+    <header role="banner">
+        <nav role="navigation" aria-label="Primary Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 id="hero-title">Welcome to My Portfolio</h1>
+                <p class="subtitle">Crafting accessible, semantic web experiences</p>
+                <a href="portfolio.html" class="cta-button" aria-label="View my portfolio projects">View My Work</a>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section aria-labelledby="featured-heading">
+            <h2 id="featured-heading">Featured Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Semantic E-Commerce Site</h3>
+                    <p>Built with pure semantic HTML5, featuring accessibility-first design patterns.</p>
+                    <a href="portfolio.html#project-1" aria-label="Learn more about Semantic E-Commerce Site project">Learn More</a>
+                </article>
+                <article class="project-card">
+                    <h3>Accessible Dashboard</h3>
+                    <p>Interactive dashboard with comprehensive ARIA implementation and keyboard navigation.</p>
+                    <a href="portfolio.html#project-2" aria-label="Learn more about Accessible Dashboard project">Learn More</a>
+                </article>
+                <article class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>This portfolio site showcasing WCAG AAA compliance and SEO best practices.</p>
+                    <a href="portfolio.html#project-3" aria-label="Learn more about Portfolio Website project">Learn More</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Core Competencies</h2>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <h3>Semantic HTML5</h3>
+                    <p>Expert in semantic markup using proper structural elements.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Web Accessibility</h3>
+                    <p>WCAG 2.1 AAA compliance, ARIA implementation, keyboard navigation.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>SEO Optimization</h3>
+                    <p>Meta tags, schema markup, structured data for search engine visibility.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section" aria-labelledby="cta-heading">
+            <h2 id="cta-heading">Ready to Work Together?</h2>
+            <p>Let's create something amazing that's both beautiful and accessible.</p>
+            <a href="contact.html" class="cta-button primary" aria-label="Contact me to start a project">Get In Touch</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+            <nav aria-label="Footer Navigation">
+                <ul class="footer-links">
+                    <li><a href="#privacy" aria-label="Privacy Policy">Privacy</a></li>
+                    <li><a href="#terms" aria-label="Terms of Service">Terms</a></li>
+                    <li><a href="#accessibility" aria-label="Accessibility Statement">Accessibility</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

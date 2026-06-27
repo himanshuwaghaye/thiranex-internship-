@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact me to discuss your web design and accessibility projects.">
+    <meta name="keywords" content="contact, get in touch, inquiry">
+    
+    <title>Contact | Professional Portfolio - Web Designer</title>
+    <link rel="canonical" href="https://yourportfolio.com/contact.html">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header Navigation -->
+    <header role="banner">
+        <nav role="navigation" aria-label="Primary Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Page Title -->
+        <section class="page-header" aria-labelledby="page-title">
+            <h1 id="page-title">Get In Touch</h1>
+            <p class="lead">Let's discuss your project and how I can help</p>
+        </section>
+
+        <!-- Contact Information & Form Container -->
+        <div class="contact-container">
+            <!-- Contact Information -->
+            <aside class="contact-info" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">Contact Information</h2>
+                
+                <address>
+                    <p>
+                        <strong>Email:</strong><br>
+                        <a href="mailto:hello@yourportfolio.com">hello@yourportfolio.com</a>
+                    </p>
+                    <p>
+                        <strong>Phone:</strong><br>
+                        <a href="tel:+91-9876543210">+91-9876543210</a>
+                    </p>
+                    <p>
+                        <strong>Location:</strong><br>
+                        Maharashtra, India
+                    </p>
+                </address>
+
+                <!-- Social Links -->
+                <nav aria-label="Social Media Links">
+                    <ul class="social-links">
+                        <li>
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Visit GitHub profile (opens in new window)">GitHub</a>
+                        </li>
+                        <li>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Visit LinkedIn profile (opens in new window)">LinkedIn</a>
+                        </li>
+                        <li>
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Twitter profile (opens in new window)">Twitter</a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Contact Form -->
+            <section class="form-container" aria-labelledby="form-heading">
+                <h2 id="form-heading">Contact Form</h2>
+                
+                <form id="contact-form" method="POST" action="#" novalidate aria-describedby="form-instructions">
+                    <p id="form-instructions" class="sr-only">Fill out the form below to send me a message. Required fields are marked with an asterisk.</p>
+                    
+                    <!-- Name Field -->
+                    <div class="form-group">
+                        <label for="name">
+                            Full Name
+                            <span class="required" aria-label="required">*</span>
+                        </label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            required 
+                            aria-required="true"
+                            aria-describedby="name-error"
+                            placeholder="John Doe"
+                            autocomplete="name"
+                        >
+                        <span id="name-error" class="error-message" role="alert" aria-live="polite"></span>
+                    </div>
+
+                    <!-- Email Field -->
+                    <div class="form-group">
+                        <label for="email">
+                            Email Address
+                            <span class="required" aria-label="required">*</span>
+                        </label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            required 
+                            aria-required="true"
+                            aria-describedby="email-error"
+                            placeholder="john@example.com"
+                            autocomplete="email"
+                        >
+                        <span id="email-error" class="error-message" role="alert" aria-live="polite"></span>
+                    </div>
+
+                    <!-- Phone Field (Optional) -->
+                    <div class="form-group">
+                        <label for="phone">Phone Number (Optional)</label>
+                        <input 
+                            type="tel" 
+                            id="phone" 
+                            name="phone" 
+                            placeholder="+91-XXXXXXXXXX"
+                            autocomplete="tel"
+                            aria-describedby="phone-hint"
+                        >
+                        <small id="phone-hint" class="form-hint">Format: +91-XXXXXXXXXX</small>
+                    </div>
+
+                    <!-- Subject Field -->
+                    <div class="form-group">
+                        <label for="subject">
+                            Subject
+                            <span class="required" aria-label="required">*</span>
+                        </label>
+                        <select 
+                            id="subject" 
+                            name="subject" 
+                            required 
+                            aria-required="true"
+                            aria-describedby="subject-error"
+                        >
+                            <option value="">Select a subject</option>
+                            <option value="project-inquiry">Project Inquiry</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <span id="subject-error" class="error-message" role="alert" aria-live="polite"></span>
+                    </div>
+
+                    <!-- Message Field -->
+                    <div class="form-group">
+                        <label for="message">
+                            Message
+                            <span class="required" aria-label="required">*</span>
+                        </label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            rows="5" 
+                            required 
+                            aria-required="true"
+                            aria-describedby="message-error message-count"
+                            placeholder="Tell me about your project..."
+                        ></textarea>
+                        <small id="message-count" class="character-count">0 / 1000 characters</small>
+                        <span id="message-error" class="error-message" role="alert" aria-live="polite"></span>
+                    </div>
+
+                    <!-- Checkbox: Terms & Privacy -->
+                    <div class="form-group checkbox-group">
+                        <input 
+                            type="checkbox" 
+                            id="agree-terms" 
+                            name="agree-terms" 
+                            required 
+                            aria-required="true"
+                            aria-describedby="terms-error"
+                        >
+                        <label for="agree-terms">
+                            I agree to the 
+                            <a href="#privacy-policy">privacy policy</a>
+                            <span class="required" aria-label="required">*</span>
+                        </label>
+                        <span id="terms-error" class="error-message" role="alert" aria-live="polite"></span>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="form-group">
+                        <button 
+                            type="submit" 
+                            class="submit-button"
+                            aria-label="Send contact form"
+                        >
+                            Send Message
+                        </button>
+                    </div>
+
+                    <!-- Success Message -->
+                    <div id="form-success" class="success-message" role="alert" aria-live="assertive" aria-hidden="true">
+                        Thank you! Your message has been sent successfully.
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+            <nav aria-label="Footer Navigation">
+                <ul class="footer-links">
+                    <li><a href="#privacy">Privacy</a></li>
+                    <li><a href="#terms">Terms</a></li>
+                    <li><a href="#accessibility">Accessibility</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="contact.js" defer></script>
+</body>
+</html>

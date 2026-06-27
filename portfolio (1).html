@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View my portfolio of accessible, semantic web design projects.">
+    <meta name="keywords" content="portfolio, projects, web design, accessibility, HTML5">
+    
+    <title>Portfolio | Professional Portfolio - Web Designer</title>
+    <link rel="canonical" href="https://yourportfolio.com/portfolio.html">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header Navigation -->
+    <header role="banner">
+        <nav role="navigation" aria-label="Primary Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Page Title -->
+        <section class="page-header" aria-labelledby="page-title">
+            <h1 id="page-title">My Portfolio</h1>
+            <p class="lead">A collection of accessible, semantic web projects</p>
+        </section>
+
+        <!-- Filter Navigation (Optional) -->
+        <nav class="filter-nav" aria-label="Portfolio Filters">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+            <button class="filter-btn" data-filter="accessibility" aria-pressed="false">Accessibility</button>
+            <button class="filter-btn" data-filter="semantic" aria-pressed="false">Semantic HTML</button>
+        </nav>
+
+        <!-- Projects Grid -->
+        <section class="portfolio-grid" aria-labelledby="projects-heading">
+            <h2 id="projects-heading" class="sr-only">Portfolio Projects</h2>
+
+            <!-- Project 1 -->
+            <article id="project-1" class="project-card" data-category="semantic accessibility">
+                <div class="project-image" aria-label="Semantic E-Commerce Site project preview">
+                    <div class="image-placeholder">Project Image</div>
+                </div>
+                <div class="project-info">
+                    <h3>Semantic E-Commerce Site</h3>
+                    <p class="project-description">A fully responsive e-commerce website built with semantic HTML5, featuring proper heading hierarchy, ARIA labels, and keyboard navigation.</p>
+                    <div class="project-tags" role="list">
+                        <span role="listitem" class="tag">HTML5</span>
+                        <span role="listitem" class="tag">Accessibility</span>
+                        <span role="listitem" class="tag">CSS3</span>
+                    </div>
+                    <div class="project-meta">
+                        <time datetime="2024-01">January 2024</time>
+                    </div>
+                    <a href="#" class="project-link" aria-label="View details of Semantic E-Commerce Site project">View Project</a>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article id="project-2" class="project-card" data-category="accessibility">
+                <div class="project-image" aria-label="Accessible Dashboard project preview">
+                    <div class="image-placeholder">Project Image</div>
+                </div>
+                <div class="project-info">
+                    <h3>Accessible Dashboard</h3>
+                    <p class="project-description">Interactive dashboard with comprehensive ARIA implementation, focus management, and full keyboard accessibility for all interactive elements.</p>
+                    <div class="project-tags" role="list">
+                        <span role="listitem" class="tag">ARIA</span>
+                        <span role="listitem" class="tag">JavaScript</span>
+                        <span role="listitem" class="tag">Accessibility</span>
+                    </div>
+                    <div class="project-meta">
+                        <time datetime="2024-02">February 2024</time>
+                    </div>
+                    <a href="#" class="project-link" aria-label="View details of Accessible Dashboard project">View Project</a>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article id="project-3" class="project-card" data-category="semantic accessibility">
+                <div class="project-image" aria-label="Semantic Portfolio Website project preview">
+                    <div class="image-placeholder">Project Image</div>
+                </div>
+                <div class="project-info">
+                    <h3>Semantic Portfolio Website</h3>
+                    <p class="project-description">This portfolio website demonstrating WCAG AAA compliance, SEO optimization, and best practices in semantic markup and accessibility standards.</p>
+                    <div class="project-tags" role="list">
+                        <span role="listitem" class="tag">HTML5</span>
+                        <span role="listitem" class="tag">SEO</span>
+                        <span role="listitem" class="tag">WCAG</span>
+                    </div>
+                    <div class="project-meta">
+                        <time datetime="2024-03">March 2024</time>
+                    </div>
+                    <a href="#" class="project-link" aria-label="View details of Semantic Portfolio Website project">View Project</a>
+                </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article id="project-4" class="project-card" data-category="semantic">
+                <div class="project-image" aria-label="Blog Platform project preview">
+                    <div class="image-placeholder">Project Image</div>
+                </div>
+                <div class="project-info">
+                    <h3>Blog Platform</h3>
+                    <p class="project-description">Content-focused blog with semantic article structure, proper use of heading hierarchy, and optimized meta tags for SEO.</p>
+                    <div class="project-tags" role="list">
+                        <span role="listitem" class="tag">HTML5</span>
+                        <span role="listitem" class="tag">SEO</span>
+                        <span role="listitem" class="tag">Content</span>
+                    </div>
+                    <div class="project-meta">
+                        <time datetime="2024-03">March 2024</time>
+                    </div>
+                    <a href="#" class="project-link" aria-label="View details of Blog Platform project">View Project</a>
+                </div>
+            </article>
+        </section>
+
+        <!-- Additional CTA -->
+        <section class="portfolio-cta" aria-labelledby="cta-heading">
+            <h2 id="cta-heading">Interested in Working Together?</h2>
+            <p>Let's discuss your next project and how I can help create something amazing.</p>
+            <a href="contact.html" class="cta-button" aria-label="Go to contact page">Get In Touch</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+            <nav aria-label="Footer Navigation">
+                <ul class="footer-links">
+                    <li><a href="#privacy">Privacy</a></li>
+                    <li><a href="#terms">Terms</a></li>
+                    <li><a href="#accessibility">Accessibility</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="portfolio.js" defer></script>
+</body>
+</html>
